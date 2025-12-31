@@ -1,5 +1,5 @@
 deployment:
-  imageRepo: lavanyaesw/payment
+  imageRepo: l500532068743.dkr.ecr.us-east-1.amazonaws.com/roboshop/payment
   imageVersion: IMAGE_VERSION
 service:
   type: ClusterIP
